@@ -1,0 +1,7 @@
+episode,seed,seed_index,repeat,t,action,env_done,done,success,end_reason,episode_return
+2,14,2,0,0,1,False,False,False,deadlock:dead_square,-2.694
+2,14,2,0,1,3,False,False,False,deadlock:dead_square,-2.694
+2,14,2,0,2,2,False,False,False,deadlock:dead_square,-2.694
+2,14,2,0,3,3,False,False,False,deadlock:dead_square,-2.694
+2,14,2,0,4,2,False,False,False,deadlock:dead_square,-2.694
+2,14,2,0,5,3,False,False,False,deadlock:dead_square,-2.694

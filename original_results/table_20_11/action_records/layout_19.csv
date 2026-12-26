@@ -1,0 +1,10 @@
+episode,seed,seed_index,repeat,t,action,env_done,done,success,end_reason,episode_return
+4,19,4,0,0,1,False,False,False,loop:ABABAB,-0.7910000000000003
+4,19,4,0,1,4,False,False,False,loop:ABABAB,-0.7910000000000003
+4,19,4,0,2,1,False,False,False,loop:ABABAB,-0.7910000000000003
+4,19,4,0,3,4,False,False,False,loop:ABABAB,-0.7910000000000003
+4,19,4,0,4,3,False,False,False,loop:ABABAB,-0.7910000000000003
+4,19,4,0,5,4,False,False,False,loop:ABABAB,-0.7910000000000003
+4,19,4,0,6,3,False,False,False,loop:ABABAB,-0.7910000000000003
+4,19,4,0,7,4,False,False,False,loop:ABABAB,-0.7910000000000003
+4,19,4,0,8,3,False,False,False,loop:ABABAB,-0.7910000000000003
