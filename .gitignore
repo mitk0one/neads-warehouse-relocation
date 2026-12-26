@@ -1,0 +1,10 @@
+# Results are created again by the experiments
+results/
+
+# Python and PyCharm
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.venv/
+venv/
