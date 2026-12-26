@@ -1,0 +1,4 @@
+# Only for method_comparison/run_deep_rl.py (large download)
+-r requirements.txt
+gymnasium==1.2.2
+stable-baselines3==2.7.0

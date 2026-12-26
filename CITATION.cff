@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "NEADS (Custom NEAT) - warehouse relocation"
+authors:
+  - family-names: Lyubchev
+    given-names: Dimitar
+    affiliation: "University of National and World Economy, Sofia"
+license: MIT
+version: "1.0.0"
+date-released: 2026-12-26
+repository-code: "https://github.com/mitk0one/neads-warehouse-relocation"

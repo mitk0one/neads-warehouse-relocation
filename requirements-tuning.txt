@@ -1,0 +1,5 @@
+# Only for hyperparameter_search/
+-r requirements.txt
+scipy==1.15.2
+scikit-optimize==0.10.2
+gymnasium==1.2.2
