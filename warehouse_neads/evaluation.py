@@ -39,7 +39,7 @@ class Episode:
 
     @property
     def outcome(self) -> str:
-        """Short label used in Table 20.11."""
+        """Short label used in Table 20.6.3-3."""
         if self.solved:
             return "solved"
         return {"deadlock": "blocked", "loop": "cycle"}.get(self.end_reason.split(":")[0], self.end_reason)

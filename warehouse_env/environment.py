@@ -19,7 +19,7 @@ from .renderer import render_warehouse
 WALL, FLOOR, TARGET, LOAD_ON_TARGET, LOAD, WORKER = range(6)
 
 # In the original run, layout "seed s" was generated from the random state s + 17.
-# This was confirmed against the recorded images of all 12 cases in Table 20.11.
+# This was confirmed against the recorded images of all 12 cases in Table 20.6.3-3.
 LAYOUT_SEED_OFFSET = 17
 
 ACTION_NAMES = {

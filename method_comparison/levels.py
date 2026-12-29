@@ -12,7 +12,7 @@ LEVELS = {
         rows=["0000000", "0110000", "0111120", "0121110", "0110110", "0000210", "0000000"],
         worker=(1, 2), loads=[(2, 2), (2, 4), (4, 4)],
     ),
-    # Solved by Q-learning in the saved experiment of 2024 (20 steps); also shown in Figure 12.1.
+    # Solved by Q-learning in the saved experiment of 2024 (20 steps); also shown in Figure 12.4-1.
     "q_learning_layout": dict(
         rows=["0000000", "0112000", "0111000", "0111000", "0112200", "0111100", "0000000"],
         worker=(3, 1), loads=[(2, 2), (3, 2), (4, 2)],

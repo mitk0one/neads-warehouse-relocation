@@ -1,4 +1,4 @@
-"""Test a saved NEADS network on the 12 warehouse layouts (Table 20.11)."""
+"""Test a saved NEADS network on the 12 warehouse layouts (Table 20.6.3-3)."""
 import argparse
 import csv
 from pathlib import Path
