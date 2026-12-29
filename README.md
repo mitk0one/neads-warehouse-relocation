@@ -95,6 +95,8 @@ python -m method_comparison.run_deep_rl --method dqn
 
 ## Свързани хранилища
 
+- [Планиране на софтуерен екип – версия 1](https://github.com/mitk0one/ga-software-team-planning)
+- [Планиране на софтуерен екип – версия 2](https://github.com/mitk0one/ga-software-team-planning-v2)
 - [Графици за персонал – версия 1](https://github.com/mitk0one/neads-staff-scheduling-v1)
 - [Графици за персонал – версия 2](https://github.com/mitk0one/neads-staff-scheduling-v2)
 
